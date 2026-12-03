@@ -2,8 +2,8 @@
  "demo": true,
  "store": {
   "name": "سوبر ماركت الشامي",
-  "whatsapp": "",
-  "phone": "",
+  "whatsapp": "01275233784",
+  "phone": "01275233784",
   "address": "",
   "hours": "",
   "delivery_fee": 0,
@@ -18,7 +18,7 @@
    "old_price": null,
    "category": "بقالة",
    "emoji": "🍚",
-   "image": "",
+   "image": "https://www.google.com/search?client=ms-android-realme-terr1-rso2&sa=X&sca_esv=4b4cbb0f4166c52d&udm=2&sxsrf=AKL5yDgJwQzl_GYMWiVjCU7aDCSg9r_2vw:1796291059533&q=%D8%B1%D8%B2+%D8%A7%D8%A8%D9%8A%D8%B6+%D9%83%D9%8A%D8%B3&stick=H4sIAAAAAAAAAFvEKnJj441NCjeW31hxs-vGNoWbzUBqMwDqoQGBFwAAAA&source=univ&ved=2ahUKEwjNyJDU-baYAxX9SvEDHUu4OmsQrNwCegQIahAA&biw=360&bih=763&dpr=3",
    "available": true
   },
   {
