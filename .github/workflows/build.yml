@@ -1,0 +1,29 @@
+name: Build APK
+on:
+  push:
+    paths-ignore: ['catalog.json']
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.29.3'
+          channel: stable
+      - run: python3 -m json.tool catalog.json > /dev/null
+      - run: flutter create --platforms=android --org com.mys --project-name alshamy_market .
+      - run: rm -rf test
+      - run: python3 native/patch.py
+      - run: flutter pub get
+      - run: flutter build apk --release --dart-define=CATALOG_URL=https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/catalog.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alshamy-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error

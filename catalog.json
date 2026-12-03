@@ -1,0 +1,168 @@
+{
+ "demo": true,
+ "store": {
+  "name": "سوبر ماركت الشامي",
+  "whatsapp": "",
+  "phone": "",
+  "address": "",
+  "hours": "",
+  "delivery_fee": 0,
+  "min_order": 0
+ },
+ "products": [
+  {
+   "id": "1",
+   "name": "أرز أبيض",
+   "unit": "1 كجم",
+   "price": 35,
+   "old_price": null,
+   "category": "بقالة",
+   "emoji": "🍚",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "2",
+   "name": "مكرونة",
+   "unit": "400 جم",
+   "price": 12,
+   "old_price": null,
+   "category": "بقالة",
+   "emoji": "🍝",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "3",
+   "name": "سكر",
+   "unit": "1 كجم",
+   "price": 32,
+   "old_price": 36,
+   "category": "بقالة",
+   "emoji": "🧂",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "4",
+   "name": "زيت",
+   "unit": "800 مل",
+   "price": 65,
+   "old_price": null,
+   "category": "بقالة",
+   "emoji": "🫗",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "5",
+   "name": "لبن",
+   "unit": "1 لتر",
+   "price": 45,
+   "old_price": null,
+   "category": "ألبان وبيض",
+   "emoji": "🥛",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "6",
+   "name": "جبنة بيضاء",
+   "unit": "500 جم",
+   "price": 60,
+   "old_price": 70,
+   "category": "ألبان وبيض",
+   "emoji": "🧀",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "7",
+   "name": "بيض",
+   "unit": "طبق 30",
+   "price": 165,
+   "old_price": null,
+   "category": "ألبان وبيض",
+   "emoji": "🥚",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "8",
+   "name": "طماطم",
+   "unit": "1 كجم",
+   "price": 15,
+   "old_price": null,
+   "category": "خضار وفاكهة",
+   "emoji": "🍅",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "9",
+   "name": "بطاطس",
+   "unit": "1 كجم",
+   "price": 18,
+   "old_price": null,
+   "category": "خضار وفاكهة",
+   "emoji": "🥔",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "10",
+   "name": "موز",
+   "unit": "1 كجم",
+   "price": 30,
+   "old_price": null,
+   "category": "خضار وفاكهة",
+   "emoji": "🍌",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "11",
+   "name": "مياه معدنية",
+   "unit": "1.5 لتر",
+   "price": 10,
+   "old_price": null,
+   "category": "مشروبات",
+   "emoji": "💧",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "12",
+   "name": "شاي",
+   "unit": "250 جم",
+   "price": 55,
+   "old_price": null,
+   "category": "مشروبات",
+   "emoji": "🍵",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "13",
+   "name": "مسحوق غسيل",
+   "unit": "1 كجم",
+   "price": 75,
+   "old_price": 85,
+   "category": "منظفات",
+   "emoji": "🧺",
+   "image": "",
+   "available": true
+  },
+  {
+   "id": "14",
+   "name": "سائل أطباق",
+   "unit": "1 لتر",
+   "price": 40,
+   "old_price": null,
+   "category": "منظفات",
+   "emoji": "🧴",
+   "image": "",
+   "available": true
+  }
+ ]
+}
